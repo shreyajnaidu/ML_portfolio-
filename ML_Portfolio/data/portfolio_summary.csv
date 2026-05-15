@@ -1,0 +1,4 @@
+Portfolio,Strategy,Return (%),Risk (%),Sharpe
+Conservative,Min Risk / Low cluster dominant,17.71,16.12,0.73
+Moderate,Max Sharpe / All clusters,22.42,19.17,0.86
+Aggressive,Max Return / High+Mid cluster dominant,29.47,47.94,0.49
